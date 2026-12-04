@@ -1,0 +1,18 @@
+{
+  "mode": "SIMULATION",
+  "explorateur": "Explorateur NOMAD",
+  "activite": {
+    "etat": "EN_MOUVEMENT",
+    "vigilance": "NORMALE",
+    "derniereActivite": "2026-12-03T12:00:00"
+  },
+  "parametres": {
+    "frequenceCardiaque": 88,
+    "niveauActivite": 72,
+    "tempsRepos": 15
+  },
+  "surveillance": {
+    "statut": "NORMAL",
+    "message": "Activite reguliere detectee"
+  }
+}

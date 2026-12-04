@@ -1,0 +1,13 @@
+{
+  "id": "EXP-001",
+  "nom": "Explorateur NOMAD",
+  "role": "EXPLORATEUR",
+  "expedition": "Seul dans le Namib",
+  "localisation": "Desert du Namib, Namibie",
+  "contact": {
+    "telephoneSatellite": "SIMULATION",
+    "centreControle": "NOMAD HQ"
+  },
+  "statut": "ACTIF",
+  "modeSurveillance": "SIMULATION"
+}

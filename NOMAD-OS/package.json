@@ -1,0 +1,19 @@
+{
+  "name": "nomad-os",
+  "version": "1.0.0",
+  "description": "NOMAD OS - assistant numérique d'un explorateur en conditions extrêmes (web + terminal)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-terminal.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

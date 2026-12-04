@@ -1,0 +1,40 @@
+{
+  "alertes": [
+    {
+      "id": 1,
+      "type": "TEMPERATURE",
+      "niveau": "WARNING",
+      "titre": "Température élevée",
+      "message": "La chaleur exige une surveillance renforcée.",
+      "active": true,
+      "date": "2026-12-04T12:00:00"
+    },
+    {
+      "id": 2,
+      "type": "WATER",
+      "niveau": "INFO",
+      "titre": "Surveillance de l'eau",
+      "message": "La réserve d'eau est à 85 pour cent.",
+      "active": true,
+      "date": "2026-12-04T12:00:00"
+    },
+    {
+      "id": 3,
+      "type": "BATTERY",
+      "niveau": "INFO",
+      "titre": "Batterie opérationnelle",
+      "message": "La batterie est chargée à 92 pour cent.",
+      "active": true,
+      "date": "2026-12-04T12:00:00"
+    },
+    {
+      "id": 4,
+      "type": "SNAKE",
+      "niveau": "WARNING",
+      "titre": "Serpent détecté",
+      "message": "CH2019 signale un serpent à 40 m du camp. Rester vigilant.",
+      "active": true,
+      "date": "2026-12-04T12:00:00"
+    }
+  ]
+}

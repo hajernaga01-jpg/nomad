@@ -1,0 +1,564 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1220">
+    <title>NOMAD OS | Expedition Command</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-symbol">N</div>
+            <div>
+                <h1>NOMAD<span>OS</span></h1>
+                <small>EXPEDITION COMMAND</small>
+            </div>
+        </div>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="navigation">
+            <a href="#dashboard" class="nav-link active">
+                <span>◫</span> Dashboard
+            </a>
+            <a href="#environment" class="nav-link">
+                <span>◉</span> Environment
+            </a>
+            <a href="#mission" class="nav-link">
+                <span>⌖</span> Mission control
+            </a>
+            <a href="#checklist" class="nav-link">
+                <span>☷</span> Equipment checklist
+            </a>
+            <a href="#health" class="nav-link">
+                <span>♡</span> Health monitor
+            </a>
+            <a href="#alerts" class="nav-link">
+                <span>⚠</span> Alert center
+            </a>
+            <a href="#rescue" class="nav-link">
+                <span>✚</span> Rescue center
+            </a>
+            <a href="#terminal" class="nav-link">
+                <span>&gt;_</span> Terminal access
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="connection">
+                <span class="status-dot"></span>
+                SYSTEM OPERATIONAL
+            </div>
+            <div class="profile">
+                <div class="avatar">EX</div>
+                <div>
+                    <strong>Explorer NOMAD</strong>
+                    <small>Field operator</small>
+                </div>
+            </div>
+            <p class="sidebar-version">NOMAD OS · VERSION 1.0</p>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div id="sos-banner" class="sos-banner" hidden role="alert">
+            <span class="sos-pulse"></span>
+            <div>
+                <strong id="sos-banner-title">SOS ACTIVE</strong>
+                <small id="sos-banner-text"></small>
+            </div>
+            <button type="button" class="resolve-button" id="sos-banner-resolve">RESOLVE</button>
+        </div>
+
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">EXPEDITIONS / <span>NAMIB 001</span></div>
+                <h2>Command dashboard</h2>
+            </div>
+
+            <div class="topbar-right">
+                <div class="demo-badge">
+                    <span class="status-dot"></span>
+                    DEMO MODE
+                </div>
+                <div class="date-label" id="live-label">LIVE · SYNC 3 s</div>
+            </div>
+        </header>
+
+        <section class="welcome-section" id="dashboard">
+            <div class="welcome-content">
+                <div class="eyebrow">MISSION CONTROL · NAMIBIA</div>
+                <h1>Alone in the <span>Namib.</span></h1>
+                <p>
+                    Your expedition intelligence system.
+                    Stay informed. Stay prepared. Stay safe.
+                </p>
+                <div class="welcome-actions">
+                    <a href="#mission" class="primary-button">
+                        View expedition <span>↗</span>
+                    </a>
+                    <a href="#checklist" class="secondary-button">
+                        Check equipment
+                    </a>
+                </div>
+            </div>
+
+            <div class="mission-status">
+                <span class="status-caption">MISSION STATUS</span>
+                <strong id="mission-status">PLANNED</strong>
+               <p id="mission-description">
+                 Safety checks complete. Expedition ready for departure.
+               </p>
+            
+                <div class="mission-progress">
+                    <div class="progress-heading">
+                        <span>MISSION READINESS</span>
+                        <strong id="readiness-value">0%</strong>
+                    </div>
+                    <div class="progress-track">
+                        <div id="readiness-bar" class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KPI CARDS -->
+        <section class="section-block">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">LIVE OVERVIEW</span>
+                    <h3>Expedition indicators</h3>
+                </div>
+                <span class="simulation-label">SIMULATED DATA</span>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Temperature</span>
+                        <span class="stat-icon orange">☀</span>
+                    </div>
+                    <div class="stat-value">
+                        <strong id="temperature-value">38</strong>
+                        <span>°C</span>
+                    </div>
+                    <div class="stat-note warning-text">High temperature</div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Water reserve</span>
+                        <span class="stat-icon blue">◒</span>
+                    </div>
+                    <div class="stat-value">
+                        <strong id="water-value">85</strong>
+                        <span>%</span>
+                    </div>
+                    <div class="stat-note">Supply available</div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Battery level</span>
+                        <span class="stat-icon green">ϟ</span>
+                    </div>
+                    <div class="stat-value">
+                        <strong id="battery-value">92</strong>
+                        <span>%</span>
+                    </div>
+                    <div class="stat-note">Power operational</div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top">
+                        <span>Wind speed</span>
+                        <span class="stat-icon purple">≋</span>
+                    </div>
+                    <div class="stat-value">
+                        <strong id="wind-value">27</strong>
+                        <span>km/h</span>
+                    </div>
+                    <div class="stat-note">Wind conditions</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ENVIRONMENT -->
+        <section class="section-block" id="environment">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">FIELD INTELLIGENCE</span>
+                    <h3>Environment & location</h3>
+                </div>
+            </div>
+
+            <div class="environment-grid">
+                <article class="panel location-panel">
+                    <div class="panel-heading">
+                        <h4>Expedition location</h4>
+                        <span class="mini-tag">GPS SIMULATION</span>
+                    </div>
+                    <div class="location-visual">
+                        <div class="location-crosshair">⌖</div>
+                        <div class="location-info">
+                            <strong>Namib Desert</strong>
+                            <span>Namibia · Southern Africa</span>
+                        </div>
+                    </div>
+                    <div class="coordinates">
+                        <div>
+                            <small>LATITUDE</small>
+                            <strong>-24.7271°</strong>
+                        </div>
+                        <div>
+                            <small>LONGITUDE</small>
+                            <strong>15.3442°</strong>
+                        </div>
+                        <div>
+                            <small>ALTITUDE</small>
+                            <strong>450 m</strong>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="panel conditions-panel">
+                    <div class="panel-heading">
+                        <h4>Atmospheric conditions</h4>
+                        <span class="mini-tag">CURRENT SIMULATION</span>
+                    </div>
+                    <div class="condition-row">
+                        <span>Humidity</span>
+                        <strong id="humidity-value">18%</strong>
+                    </div>
+                    <div class="condition-row">
+                        <span>Visibility</span>
+                        <strong id="visibility-value">8 km</strong>
+                    </div>
+                    <div class="condition-row">
+                        <span>Wind speed</span>
+                        <strong id="wind-detail">27 km/h</strong>
+                    </div>
+                    <div class="condition-row">
+                        <span>Temperature</span>
+                        <strong id="temperature-detail">38 °C</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- MISSION & ALERTS -->
+        <section class="section-block two-column" id="mission">
+            <article class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">MISSION PROFILE</span>
+                        <h3>Expedition plan</h3>
+                    </div>
+                    <span class="mini-tag">NAMIB 001</span>
+                </div>
+                <div class="mission-details">
+                    <div>
+                        <small>OBJECTIVE</small>
+                        <strong id="mission-objective">Desert exploration and survival</strong>
+                    </div>
+                    <div>
+                        <small>DURATION</small>
+                        <strong id="mission-duration">48 hours</strong>
+                    </div>
+                    <div>
+                        <small>DEPARTURE</small>
+                        <strong id="mission-date">10 December 2026</strong>
+                    </div>
+                </div>
+                <a href="#checklist" class="text-link">Review mission preparation →</a>
+            </article>
+
+            <article class="panel" id="alerts">
+                <div class="panel-heading">
+                    <div>
+                        <span class="eyebrow">RISK MANAGEMENT</span>
+                        <h3>Active alerts</h3>
+                    </div>
+                    <span class="alert-count" id="alert-count">04</span>
+                </div>
+                <div id="alert-preview" class="alert-preview">
+                    <div class="alert-item">
+                        <span class="alert-indicator warning"></span>
+                        <div>
+                            <strong>High temperature</strong>
+                            <small>Temperature requires attention</small>
+                        </div>
+                        <span class="alert-level">WARNING</span>
+                    </div>
+                    <div class="alert-item">
+                        <span class="alert-indicator info"></span>
+                        <div>
+                            <strong>Water reserve</strong>
+                            <small>Supply monitoring active</small>
+                        </div>
+                        <span class="alert-level">INFO</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- CHECKLIST -->
+        <section class="section-block" id="checklist">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">PRE-DEPARTURE PROTOCOL</span>
+                    <h3>Equipment checklist</h3>
+                </div>
+                <span class="mini-tag">8 REQUIRED ITEMS</span>
+            </div>
+
+            <article class="panel">
+                <div class="checklist-summary">
+                    <div>
+                        <strong id="checklist-progress">0 / 8</strong>
+                        <span>Equipment verified</span>
+                    </div>
+                    <strong id="checklist-percent">0%</strong>
+                </div>
+                <div class="progress-track">
+                    <div id="checklist-bar" class="progress-fill"></div>
+                </div>
+                <div id="equipment-list" class="equipment-list">
+                    <p>Loading equipment checklist...</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- HEALTH -->
+        <section class="section-block" id="health">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORER SAFETY</span>
+                    <h3>Health & activity monitor</h3>
+                </div>
+                <span class="simulation-label">NOT A MEDICAL DEVICE</span>
+            </div>
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <div class="stat-top"><span>Heart rate</span><span>♡</span></div>
+                    <div class="stat-value"><strong id="heart-value">88</strong><span>bpm</span></div>
+                    <div class="stat-note">Simulated measurement</div>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-top"><span>Activity level</span><span>⌁</span></div>
+                    <div class="stat-value"><strong id="activity-value">72</strong><span>%</span></div>
+                    <div class="stat-note">Activity indicator</div>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-top"><span>Rest time</span><span>◷</span></div>
+                    <div class="stat-value"><strong id="rest-value">15</strong><span>min</span></div>
+                    <div class="stat-note">Recorded rest time</div>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-top"><span>Vigilance</span><span>◎</span></div>
+                    <div class="stat-value"><strong id="vigilance-value">NORMAL</strong></div>
+                    <div class="stat-note">Simulated status</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPEDITION READINESS -->
+        <section class="section-block" id="readiness">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">SAFETY PROTOCOL</span>
+                    <h3>Expedition readiness</h3>
+                </div>
+                <span class="simulation-label">PRE-DEPARTURE CHECK</span>
+            </div>
+
+            <article class="panel readiness-panel">
+                <div class="readiness-header">
+                    <div>
+                        <span class="eyebrow">MISSION SAFETY STATUS</span>
+                        <h3 id="departure-status">CHECKING...</h3>
+                    </div>
+                    <div id="departure-indicator" class="readiness-indicator">
+                        <span></span>
+                        <strong>VERIFYING</strong>
+                    </div>
+                </div>
+
+                <div class="readiness-conditions">
+
+                    <div class="readiness-condition" id="equipment-condition">
+                        <div class="readiness-condition-icon">01</div>
+                        <div class="readiness-condition-info">
+                            <strong>Equipment verified</strong>
+                            <span>Mandatory survival equipment</span>
+                        </div>
+                        <span class="condition-status" id="equipment-status">CHECKING</span>
+                    </div>
+
+                    <div class="readiness-condition" id="water-condition">
+                        <div class="readiness-condition-icon">02</div>
+                        <div class="readiness-condition-info">
+                            <strong>Water reserve</strong>
+                            <span>Minimum required water level</span>
+                        </div>
+                        <span class="condition-status" id="water-status">CHECKING</span>
+                    </div>
+
+                    <div class="readiness-condition" id="communication-condition">
+                        <div class="readiness-condition-icon">03</div>
+                        <div class="readiness-condition-info">
+                            <strong>Satellite communication</strong>
+                            <span>Communication equipment verified</span>
+                        </div>
+                        <span class="condition-status" id="communication-status">CHECKING</span>
+                    </div>
+
+                </div>
+            </article>
+        </section>
+
+
+        <!-- RESCUE -->
+        
+<!-- RESCUE CENTER -->
+<section class="section-block" id="rescue">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">EMERGENCY MANAGEMENT</span>
+            <h3>Rescue command center</h3>
+        </div>
+        <span class="simulation-label">HEADQUARTERS SIMULATION</span>
+    </div>
+
+    <!-- RESCUE OVERVIEW -->
+    <div class="stats-grid rescue-stats">
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <span>Open incidents</span>
+                <span class="stat-icon orange">!</span>
+            </div>
+            <div class="stat-value">
+                <strong id="rescue-count">0</strong>
+            </div>
+            <div class="stat-note">Unresolved incidents</div>
+        </article>
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <span>Headquarters</span>
+                <span class="stat-icon green">◎</span>
+            </div>
+            <div class="stat-value">
+                <strong id="center-status">UNKNOWN</strong>
+            </div>
+            <div class="stat-note">Control center status</div>
+        </article>
+
+    </div>
+
+    <!-- INCIDENT LIST -->
+    <article class="panel rescue-incidents-panel">
+
+        <div class="panel-heading">
+            <div>
+                <span class="eyebrow">INCIDENT MONITORING</span>
+                <h3>Emergency incidents</h3>
+            </div>
+            <span class="mini-tag" id="rescue-last-update">
+                WAITING FOR DATA
+            </span>
+        </div>
+
+        <div id="incidents-list">
+            <p>Loading incidents...</p>
+        </div>
+
+    </article>
+
+    <!-- SOS ACTION -->
+    <article class="rescue-panel">
+        <div>
+            <span class="eyebrow">EMERGENCY SIGNAL</span>
+            <h3>Emergency assistance</h3>
+            <p>
+                Register an emergency incident and make it visible
+                to the simulated headquarters.
+            </p>
+        </div>
+
+        <button class="sos-button" id="sos-button" type="button">
+            <span>✚</span> TRIGGER SOS
+        </button>
+    </article>
+
+</section>
+
+
+
+        <!-- TERMINAL ACCESS -->
+        <section class="section-block" id="terminal">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">SAME APP · OTHER CLIENT</span>
+                    <h3>Terminal access</h3>
+                </div>
+                <span class="mini-tag">curl · 80 COLUMNS · ANSI</span>
+            </div>
+
+            <article class="terminal-window">
+                <div class="terminal-bar">
+                    <i></i><i></i><i></i>
+                    <span>nomad@namib: ~</span>
+                </div>
+                <div class="terminal-body" id="terminal-commands">
+                    <div class="terminal-line" data-cmd="curl -sL {origin}/">
+                        <code><b>$</b> curl -sL <span class="origin"></span>/</code>
+                        <button type="button" class="copy-button">COPY</button>
+                        <small># home screen : name, purpose, list of commands</small>
+                    </div>
+                    <div class="terminal-line" data-cmd="curl -sL {origin}/cockpit">
+                        <code><b>$</b> curl -sL <span class="origin"></span>/cockpit</code>
+                        <button type="button" class="copy-button">COPY</button>
+                        <small># full cockpit : gauges, mission, alerts, rescue</small>
+                    </div>
+                    <div class="terminal-line" data-cmd='curl -sL -X POST {origin}/sos -d "description=Serpent detecte"'>
+                        <code><b>$</b> curl -sL -X POST <span class="origin"></span>/sos -d "description=Serpent detecte"</code>
+                        <button type="button" class="copy-button">COPY</button>
+                        <small># triggers an SOS : watch the red banner appear on this page</small>
+                    </div>
+                    <div class="terminal-line" data-cmd="curl -sL {origin}/demo">
+                        <code><b>$</b> curl -sL <span class="origin"></span>/demo</code>
+                        <button type="button" class="copy-button">COPY</button>
+                        <small># 7-second animated demonstration</small>
+                    </div>
+                </div>
+            </article>
+            <p class="terminal-note">
+                Every terminal command reads and writes the same data as this dashboard.
+                This page refreshes automatically.
+            </p>
+        </section>
+
+        <footer class="footer">
+            <span>NOMAD OS © 2026 · EXPEDITION INTELLIGENCE</span>
+            <span>DEMO ENVIRONMENT · SIMULATED DATA</span>
+        </footer>
+
+    </main>
+</div>
+
+<div id="toast-zone" class="toast-zone" aria-live="polite"></div>
+<script src="/js/app.js"></script>
+</body>
+</html>

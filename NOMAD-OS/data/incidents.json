@@ -1,0 +1,10 @@
+{
+  "incidents": [],
+  "prochainId": 1,
+  "centreControle": {
+    "nom": "NOMAD - BASE DE CONTRÔLE",
+    "statut": "NORMAL",
+    "mode": "SIMULATION",
+    "derniereAlerte": null
+  }
+}

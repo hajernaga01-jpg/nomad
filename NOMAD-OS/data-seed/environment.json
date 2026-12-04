@@ -1,0 +1,23 @@
+{
+  "zone": "Désert du Namib",
+  "position": {
+    "latitude": -24.7271,
+    "longitude": 15.3442,
+    "altitude": 450
+  },
+  "conditions": {
+    "temperature": 38,
+    "humidite": 18,
+    "vitesseVent": 27,
+    "visibilite": 8
+  },
+  "ressources": {
+    "niveauEau": 85,
+    "batterie": 92
+  },
+  "securite": {
+    "niveau": "ATTENTION",
+    "message": "Température élevée : hydratation régulière nécessaire"
+  },
+  "derniereMiseAJour": "2026-12-03T12:00:00"
+}

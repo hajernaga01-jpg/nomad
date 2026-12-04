@@ -1,0 +1,23 @@
+{
+  "id": "MISSION-001",
+  "nom": "Seul dans le Namib",
+  "explorateur": "Explorateur NOMAD",
+  "destination": "Désert du Namib, Namibie",
+  "objectif": "Assurer la survie et la sécurité de l'explorateur pendant son expédition dans le désert du Namib",
+  "dateDepart": "2026-12-10",
+  "dureePrevue": "48 heures",
+  "statut": "PLANNED",
+  "progression": 0,
+  "itineraire": [
+    "Camp de base",
+    "Zone désertique",
+    "Point de contrôle A",
+    "Point de contrôle B",
+    "Camp de base"
+  ],
+  "conditionsDepart": {
+    "equipementVerifie": false,
+    "eauSuffisante": true,
+    "communicationVerifiee": true
+  }
+}
